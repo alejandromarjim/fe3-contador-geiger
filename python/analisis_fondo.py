@@ -10,7 +10,9 @@ from scipy.stats import poisson
 # Busca fondo.csv (sus datos) y, si no esta, los datos simulados
 fichero = None
 for nombre in ['fondo.csv', 'fondo_ejemplo.csv']:
-    for carpeta in ['.', '..', os.path.join('..', '..')]:
+    for carpeta in ['.', '..', os.path.join('..', 'datos'),
+                    os.path.join('..', '..'),
+                    os.path.join('..', '..', 'datos')]:
         ruta = os.path.join(carpeta, nombre)
         if fichero is None and os.path.exists(ruta):
             fichero = ruta

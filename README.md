@@ -4,24 +4,29 @@
 
 Análisis del recuento de fondo: agrupa las cuentas en intervalos, compara la varianza con la media y dibuja el histograma frente a la distribución de Poisson. Se puede trabajar en **MATLAB** o en **Python**.
 
-**Datos de ejemplo:** `fondo_ejemplo.csv` son 600 s de recuento **simulado** (0,45 cuentas por segundo), para probar el código antes de la práctica. Para descargar sus datos del contador GQ GMC-320 Plus se usa el programa del fabricante (GQ Electronics).
+**Datos de ejemplo:** `datos/fondo_ejemplo.csv` son 600 s de recuento **simulado** (0,45 cuentas por segundo), para probar el código antes de la práctica. Para descargar sus datos del contador GQ GMC-320 Plus se usa el programa del fabricante (GQ Electronics).
+
+**Carpetas:** elija la de MATLAB o la de Python; las dos hacen lo mismo.
+- `matlab/`: los programas de MATLAB (en `matlab/en/`, con los comentarios en inglés).
+- `python/`: los mismos programas en Python, como archivos `.py` y como cuadernos de Jupyter `.ipynb` (en `python/en/`, con los comentarios en inglés), y `requirements.txt` con las librerías.
+- `datos/`: datos de ejemplo para probar el código antes de la práctica.
 
 **Descargar:** botón verde «Code» → «Download ZIP» y descomprima la carpeta.
 
-## Opción 1: MATLAB
+## Opción 1: MATLAB (carpeta `matlab/`)
 
 | Archivo | Para qué |
 |---|---|
-| `analisis_fondo.m` | Lee `fondo.csv` (una columna con las cuentas de cada segundo) y hace el análisis. Es el código del guion. |
-| `en/background_analysis.m` | La misma versión con los comentarios en inglés. |
+| `matlab/analisis_fondo.m` | Lee `fondo.csv` (una columna con las cuentas de cada segundo) y hace el análisis. Es el código del guion. |
+| `matlab/en/background_analysis.m` | La misma versión con los comentarios en inglés. |
 
-**Necesita:** MATLAB R2019a o posterior (usa `readmatrix`), sin toolboxes. Para probarlo antes de la práctica, copie `fondo_ejemplo.csv` con el nombre `fondo.csv`.
+**Necesita:** MATLAB R2019a o posterior (usa `readmatrix`), sin toolboxes. Para probarlo antes de la práctica, copie `datos/fondo_ejemplo.csv` a la carpeta `matlab` con el nombre `fondo.csv`.
 
-## Opción 2: Python (sin MATLAB)
+## Opción 2: Python (carpeta `python/`, sin MATLAB)
 
 | Archivo | Para qué |
 |---|---|
-| `python/analisis_fondo.py` y `.ipynb` | El mismo análisis. Buscan `fondo.csv` en la carpeta `python/` o en la raíz del repositorio; si no está, usan `fondo_ejemplo.csv`. |
+| `python/analisis_fondo.py` y `.ipynb` | El mismo análisis. Buscan `fondo.csv` en la carpeta `python/` o en la raíz del repositorio; si no está, usan `datos/fondo_ejemplo.csv`. |
 | `python/en/` | Las mismas versiones con los comentarios en inglés. |
 
 **Librerías** (`python/requirements.txt`): numpy, scipy, matplotlib y jupyter.
@@ -44,24 +49,29 @@ Física Experimental III · Grado en Física · Universidad de Castilla-La Manch
 
 Analysis of the background count: it groups the counts into intervals, compares the variance with the mean and plots the histogram against the Poisson distribution. You can work in **MATLAB** or in **Python**.
 
-**Sample data:** `fondo_ejemplo.csv` holds 600 s of **simulated** counts (0.45 counts per second), to try the code before the lab session. The manufacturer's software (GQ Electronics) is used to download your data from the GQ GMC-320 Plus counter.
+**Sample data:** `datos/fondo_ejemplo.csv` holds 600 s of **simulated** counts (0.45 counts per second), to try the code before the lab session. The manufacturer's software (GQ Electronics) is used to download your data from the GQ GMC-320 Plus counter.
+
+**Folders:** choose the MATLAB one or the Python one; both do the same.
+- `matlab/`: the MATLAB programs (in `matlab/en/`, with comments in English).
+- `python/`: the same programs in Python, as `.py` files and as Jupyter notebooks `.ipynb` (in `python/en/`, with comments in English), and `requirements.txt` with the libraries.
+- `datos/`: sample data to try the code before the lab session.
 
 **Download:** green “Code” button → “Download ZIP” and unzip the folder.
 
-## Option 1: MATLAB
+## Option 1: MATLAB (`matlab/` folder)
 
 | File | Purpose |
 |---|---|
-| `en/background_analysis.m` | Reads `fondo.csv` (one column with the counts in each second) and performs the analysis. This is the code in the lab script. |
-| `analisis_fondo.m` | Spanish version. |
+| `matlab/en/background_analysis.m` | Reads `fondo.csv` (one column with the counts in each second) and performs the analysis. This is the code in the lab script. |
+| `matlab/analisis_fondo.m` | Spanish version. |
 
-**Requires:** MATLAB R2019a or later (it uses `readmatrix`), no toolboxes. To try it before the lab session, copy `fondo_ejemplo.csv` as `fondo.csv`.
+**Requires:** MATLAB R2019a or later (it uses `readmatrix`), no toolboxes. To try it before the lab session, copy `datos/fondo_ejemplo.csv` into the `matlab` folder as `fondo.csv`.
 
-## Option 2: Python (without MATLAB)
+## Option 2: Python (`python/` folder, without MATLAB)
 
 | File | Purpose |
 |---|---|
-| `python/en/background_analysis.py` and `.ipynb` | The same analysis. They look for `fondo.csv` in the `python/` folder or in the root of the repository; if it is not there, they use `fondo_ejemplo.csv`. |
+| `python/en/background_analysis.py` and `.ipynb` | The same analysis. They look for `fondo.csv` in the `python/` folder or in the root of the repository; if it is not there, they use `datos/fondo_ejemplo.csv`. |
 | `python/` | Spanish versions. |
 
 **Libraries** (`python/requirements.txt`): numpy, scipy, matplotlib and jupyter.
